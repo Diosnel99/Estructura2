@@ -1,0 +1,31 @@
+2026-01-08 01:54:20,066 - INFO - === INICIANDO CARGA ARCHIVOS EXCEL ===
+2026-01-08 01:54:20,133 - INFO - OK - Conexion a PostgreSQL exitosa
+2026-01-08 01:54:20,162 - INFO - Procesando bd_correcion_ofertas.xlsx - Hoja: OFERTASNORMALES
+2026-01-08 01:54:20,681 - INFO - Datos procesados: 437 filas, 4 columnas
+2026-01-08 01:54:20,682 - INFO - Columnas finales: ['nro_promo', 'src_filename', 'src_rownum', 'load_ts']
+2026-01-08 01:54:20,890 - INFO - OK - Insertados 437 registros en stg.xlsx_bd_correccion_ofertas
+2026-01-08 01:54:20,899 - INFO - Procesando FormatoOfertas.xlsx - Hoja: carga_ofertas
+2026-01-08 01:54:22,796 - INFO - Datos procesados: 18265 filas, 10 columnas
+2026-01-08 01:54:22,797 - INFO - Columnas finales: ['det_codigo', 'cupon', 'cod_sucursal', 'fecha_ini_promo', 'fecha_fin_promo', 'det_precio_acuerdo', 'observacion', 'src_filename', 'src_rownum', 'load_ts']
+2026-01-08 01:54:26,774 - INFO - OK - Insertados 18265 registros en stg.xlsx_formato_ofertas
+2026-01-08 01:54:26,782 - INFO - Procesando Esqueleto contable.xlsx - Hoja: esqueleto
+2026-01-08 01:54:26,914 - INFO - Datos procesados: 278 filas, 19 columnas
+2026-01-08 01:54:26,914 - INFO - Columnas finales: ['Orden', 'imputable', 'descripcion_cuenta', 'cuenta', 'cuenta_madre', 'Orden_1', 'n1', 'n2', 'n3', 'n4', 'n5', 'Nivel1', 'Nivel2', 'Nivel3', 'Nivel4', 'Nivel5', 'src_filename', 'src_rownum', 'load_ts']
+2026-01-08 01:54:27,105 - INFO - OK - Insertados 278 registros en stg.xlsx_esqueleto_contable
+2026-01-08 01:54:27,109 - INFO - Procesando Esqueleto contable.xlsx - Hoja: bd_plancuentas_balance
+2026-01-08 01:54:27,200 - INFO - Datos procesados: 330 filas, 23 columnas
+2026-01-08 01:54:27,201 - INFO - Columnas finales: ['codigo_empresa', 'tipo_cuenta', 'nivel', 'imputable', 'descripcion_cuenta', 'cuenta', 'cuenta_madre', 'Orden', 'n1', 'n2', 'n3', 'n4', 'n5', 'n6', 'Nivel1', 'Nivel2', 'Nivel3', 'Nivel4', 'Nivel5', 'Nivel6', 'src_filename', 'src_rownum', 'load_ts']
+2026-01-08 01:54:27,388 - INFO - OK - Insertados 330 registros en stg.xlsx_bd_plancuentas_balance
+2026-01-08 01:54:27,394 - INFO - Procesando Esqueleto contable.xlsx - Hoja: ctas_agregar
+2026-01-08 01:54:27,447 - INFO - Columnas vacías eliminadas: ['alias', 'tipo_cuenta', 'nivel', 'nombre_empresa', 'ruc', 'concatenar', 'cuenta_madre']
+2026-01-08 01:54:27,449 - INFO - Datos procesados: 5 filas, 7 columnas
+2026-01-08 01:54:27,450 - INFO - Columnas finales: ['codigo_empresa', 'imputable', 'descripcion_cuenta', 'cuenta', 'src_filename', 'src_rownum', 'load_ts']
+2026-01-08 01:54:27,525 - INFO - OK - Insertados 5 registros en stg.xlsx_ctas_agregar
+2026-01-08 01:54:27,530 - INFO - Procesando Esqueleto contable.xlsx - Hoja: exc
+2026-01-08 01:54:27,569 - INFO - OK - Archivo Esqueleto contable.xlsx está vacío
+2026-01-08 01:54:27,574 - INFO - Procesando Esqueleto contable.xlsx - Hoja: exc_matriz
+2026-01-08 01:54:27,615 - INFO - Datos procesados: 52 filas, 5 columnas
+2026-01-08 01:54:27,615 - INFO - Columnas finales: ['cuenta', 'desc_cuenta', 'src_filename', 'src_rownum', 'load_ts']
+2026-01-08 01:54:27,798 - INFO - OK - Insertados 52 registros en stg.xlsx_exc_matriz
+2026-01-08 01:54:27,799 - INFO - OK - Conexiones cerradas
+2026-01-08 01:54:27,799 - INFO - === CARGA EXCEL COMPLETADA EXITOSAMENTE ===

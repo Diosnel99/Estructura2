@@ -1,0 +1,10 @@
+2026-01-08 01:00:06,356 - INFO - === INICIANDO CARGA AUTOMATICA ===
+2026-01-08 01:00:06,421 - INFO - OK - Conexion a SQL Server exitosa
+2026-01-08 01:00:06,480 - INFO - OK - Conexion a PostgreSQL exitosa
+2026-01-08 01:00:11,326 - INFO - Rango automático: 2025-12-30 00:00:00 a 2026-01-08
+2026-01-08 01:00:26,966 - INFO - OK - Datos borrados desde 2025-12-30 00:00:00 hasta 2026-01-08
+2026-01-08 01:00:26,966 - INFO - Obteniendo datos desde 2025-12-30 00:00:00 hasta 2026-01-08
+2026-01-08 01:05:42,142 - INFO - OK - Insertados 402089 registros en stg.bi_compra_venta
+2026-01-08 01:05:42,145 - INFO - OK - Carga exitosa: 402089 registros
+2026-01-08 01:05:42,253 - INFO - OK - Conexiones cerradas
+2026-01-08 01:05:42,253 - INFO - === CARGA AUTOMATICA COMPLETADA EXITOSAMENTE ===

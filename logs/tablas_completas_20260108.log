@@ -1,0 +1,43 @@
+2026-01-08 01:05:43,751 - INFO - === INICIANDO CARGA TABLAS COMPLETAS ===
+2026-01-08 01:05:43,793 - INFO - OK - Conexion a SQL Server exitosa
+2026-01-08 01:05:43,858 - INFO - OK - Conexion a PostgreSQL exitosa
+2026-01-08 01:05:43,858 - INFO - Procesando tabla: bi_depositos
+2026-01-08 01:05:44,019 - INFO - OK - Insertados 59 registros en stg.bi_depositos
+2026-01-08 01:05:44,019 - INFO - Procesando tabla: bi_productos
+2026-01-08 01:06:48,969 - INFO - OK - Insertados 70724 registros en stg.bi_productos
+2026-01-08 01:06:49,002 - INFO - Procesando tabla: bi_productos_compuestos
+2026-01-08 01:06:49,566 - INFO - OK - Insertados 4369 registros en stg.bi_productos_compuestos
+2026-01-08 01:06:49,568 - INFO - Procesando tabla: bi_proveedores
+2026-01-08 01:06:55,041 - INFO - OK - Insertados 4274 registros en stg.bi_proveedores
+2026-01-08 01:06:55,045 - INFO - Procesando tabla: bi_sucursales
+2026-01-08 01:06:55,141 - INFO - OK - Insertados 17 registros en stg.bi_sucursales
+2026-01-08 01:06:55,142 - INFO - Procesando tabla: bi_tipo_documentos
+2026-01-08 01:06:55,255 - INFO - OK - Insertados 389 registros en stg.bi_tipo_documentos
+2026-01-08 01:06:55,255 - INFO - Procesando tabla: bi_vendedores
+2026-01-08 01:06:55,346 - INFO - OK - Insertados 73 registros en stg.bi_vendedores
+2026-01-08 01:06:55,346 - INFO - Procesando tabla: v_promo_mayorista
+2026-01-08 01:08:28,086 - INFO - OK - Insertados 305650 registros en stg.v_promo_mayorista
+2026-01-08 01:08:28,121 - INFO - Procesando tabla: vi_promos_det_cupon
+2026-01-08 01:12:10,862 - INFO - OK - Insertados 249940 registros en stg.vi_promos_det_cupon
+2026-01-08 01:12:10,902 - INFO - Procesando tabla: vi_agenda_pago
+2026-01-08 01:14:42,522 - INFO - OK - Insertados 388669 registros en stg.vi_agenda_pago
+2026-01-08 01:14:42,580 - INFO - Procesando tabla: vi_centro_costo
+2026-01-08 01:14:42,667 - INFO - OK - Insertados 34 registros en stg.vi_centro_costo
+2026-01-08 01:14:42,667 - INFO - Procesando tabla: vi_funcionarios
+2026-01-08 01:14:44,555 - INFO - OK - Insertados 4101 registros en stg.vi_funcionarios
+2026-01-08 01:14:44,558 - INFO - Procesando tabla: vi_plan_cuentas
+2026-01-08 01:14:44,939 - INFO - OK - Insertados 1182 registros en stg.vi_plan_cuentas
+2026-01-08 01:14:44,940 - INFO - Procesando tabla: view_powerbi_asientos
+2026-01-08 01:49:16,136 - INFO - OK - Insertados 4704514 registros en stg.view_powerbi_asientos
+2026-01-08 01:49:25,537 - INFO - Procesando tabla: vi_pcv
+2026-01-08 01:49:54,154 - INFO - OK - Insertados 62177 registros en stg.vi_pcv
+2026-01-08 01:49:54,181 - INFO - Procesando tabla con historial: bi_stock
+2026-01-08 01:50:30,017 - INFO - OK - Insertados 346022 registros en stg.bi_stock
+2026-01-08 01:50:30,033 - INFO - Procesando tabla con historial: vi_cuentas_cobrar
+2026-01-08 01:50:34,292 - INFO - OK - Insertados 2784 registros en stg.vi_cuentas_cobrar
+2026-01-08 01:50:34,294 - INFO - Procesando tabla con historial: vi_cuentas_pagar
+2026-01-08 01:51:28,511 - INFO - OK - Insertados 44675 registros en stg.vi_cuentas_pagar
+2026-01-08 01:51:28,522 - INFO - Procesando tabla con historial: view_powerbi_stock_valorizado
+2026-01-08 01:54:17,021 - INFO - OK - Insertados 346022 registros en stg.view_powerbi_stock_valorizado
+2026-01-08 01:54:17,179 - INFO - OK - Conexiones cerradas
+2026-01-08 01:54:17,180 - INFO - === CARGA TABLAS COMPLETAS EXITOSA ===
